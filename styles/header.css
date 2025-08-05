@@ -1,0 +1,61 @@
+/*!Header start  */
+header{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+.header a{
+    color: black;
+}
+.header{
+    position: relative;
+    height: 60px;
+    background-color: white;
+    color: black;
+}
+.header .header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+}
+.header-wrapper .right{
+    display: flex;
+    column-gap: 20px;
+}
+
+.header .right img{
+    width: 25px;
+    cursor: pointer;
+     display: none;
+    visibility: hidden;
+   
+}
+.sidebar{
+ visibility: hidden;
+}
+
+.sidebar nav {
+    position: absolute;
+     padding-top: 50px;
+    right: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+    text-align: center;
+    width: 200px;
+    height: 100vh;
+    background-color: white;
+    z-index: 2;
+    color: black;
+}
+
+.sidebar img{
+    cursor: pointer;
+    width: 25px;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    z-index: 3;
+}

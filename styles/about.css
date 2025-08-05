@@ -1,0 +1,30 @@
+.about-us .about-top {
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+    margin-top: 30px;
+}
+.about-us .about-bottom{
+     display: flex;
+    justify-content: center;
+    column-gap: 30px;
+    padding-bottom: 30px;
+}
+.about-us  p{
+    width: 300px;
+    color: black;
+}
+.about-us  img{
+width: 400px;
+}
+
+
+@media (max-width: 576px) {
+   .about-us p{
+    width: 200px;
+   }
+   .about-us img{
+    width: 200px;
+    height: 100px;
+   }
+}

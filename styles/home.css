@@ -1,0 +1,8 @@
+/*!Home start  */
+.home-photo img{
+   height: calc(100vh - 67px) ;
+   width: 100%;
+    object-fit: cover;
+    object-position: center;
+    padding-bottom: -100px;
+}

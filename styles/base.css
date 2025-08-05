@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap');
+
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Playwrite HU";
+    font-optical-sizing: auto;
+    color: black;
+    list-style: none;
+}
+
+body{
+    background-color: white;
+}
+
+a{
+    color: black;
+}
+
+
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/*! responsive  */
+
+@media (max-width: 1200px) {
+    .container{
+        max-width: 992px;
+    }
+    
+}
+
+@media (max-width: 992px) {
+    .container{
+        max-width: 768px;
+    }
+    
+}
+@media (max-width: 768px) {
+    .container{
+        max-width: 576px;
+    }
+    
+}
+@media (max-width: 576px) {
+    .container{
+        max-width: 400px;
+    }
+
+    .header .header-wrapper .right a{
+        display: none;
+        visibility: hidden;
+
+    }
+
+    .header .header-wrapper .right img{
+        display: flex;
+        visibility: visible;
+    }
+    .categories .categories-list{
+        display: flex;
+        flex-direction: column;
+    }  
+
+    .footer h1,a{
+        font-size: 15px;
+    }
+    .footer p{
+        font-size: 10px;
+    }
+}
+@media (max-width: 420px) {
+    .container{
+        max-width: 350px;
+    }
+    
+}
