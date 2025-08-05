@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "GoJ9-da-PyLe-1kxy",
+      });
+   })();
+</script>
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="container">
+          <div class="header-wrapper">
+            <div class="left">LOGO</div>
+            <div class="right">
+              <a href="index.html">Home</a>
+              <a href="menu.html">Menu </a>
+              <a href="about.html">About Us</a>
+              <a href="suggestion.html">Suggestion</a>
+              <img src="img/menu-svgrepo-com.png" class="open-sidebar" alt="" />
+            </div>
+          </div>
+          <div class="sidebar">
+            <img
+              src="img/close-ellipse-svgrepo-com.png"
+              class="close-sidebar"
+              alt=""
+            />
+            <nav>
+              <a href="index.html">Home</a>
+              <a href="menu.html">Menu</a>
+              <a href="about.html">About Us</a>
+              <a href="suggestion.html">Suggestion</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="suggestion">
+      
+        <h1>Do you have any suggestion or complaint text us.</h1>
+        <form class="suggestion-form" >
+          
+            <label>Name: </label>
+            <input type="text" class="name-input" placeholder="Enter Your Name" />
+          
+          
+            <label>Email: </label>
+            <input type="email" class="mail-input" placeholder="Enter Your Email">
+        
+        
+            <label>Suggestion: </label>
+            <textarea placeholder="Enter Your Suggestion" class="message"></textarea>
+          
+          <button type="button" class="btn" onclick="sendEmail()">Send</button>
+        </form>
+        
+      
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-left">
+            <div class="footer-contact">
+              <h1>Contact</h1>
+              <p>Do you have any questions? Contact With Us.</p>
+              <a href="#"
+                ><img src="img/whatsapp-color-svgrepo-com.png" alt="" /> Send a
+                Message from Whatsapp</a
+              >
+            </div>
+          </div>
+          <div class="footer-right">
+            <div class="footer-address">
+              <h1>Adress</h1>
+              <p>Şht Celal Hasan Sokak</p>
+              <a href="#"
+                ><img src="img/location-pin-svgrepo-com.png" alt="" />Find Us</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-logo">
+            <h1>LOGO</h1>
+          </div>
+          <div class="footer-social-links">
+            <a href="">
+              <img src="img/instagram-167-svgrepo-com (1).png" alt="" />
+            </a>
+            <a href="">
+              <img src="img/facebook-svgrepo-com.png" alt="" />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <script type="text/javascript" src="mail.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
